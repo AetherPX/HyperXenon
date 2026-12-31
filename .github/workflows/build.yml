@@ -18,7 +18,7 @@ jobs:
     steps:
       - name: 准备 Android NDK
         id: setup-ndk
-        uses: nttld/setup-ndk@ed92fe6cadad69be94a966a7ee3271275e62f779 # v1.6.0
+        uses: nttld/setup-ndk@main
         with:
           ndk-version: r27d
           add-to-path: false
@@ -33,7 +33,7 @@ jobs:
           remove-haskell: 'true'
           remove-codeql: 'true'
       - name: 检出仓库文件
-        uses: actions/checkout@v4
+        uses: actions/checkout@main
         with:
           repository: AetherPX/HyperXenon_private
           token: ${{ secrets.PRIVATE_TOKEN }}
