@@ -46,7 +46,7 @@ jobs:
           sudo pip3 install --break-system-packages google protobuf || sudo pip3 install google protobuf
       - name: 构建 ROM
         run: |
-          sudo bash "$GITHUB_WORKSPACE"/build/build.sh \
+          sudo bash "$GITHUB_WORKSPACE"/build.sh \
             "${{ github.event.inputs.URL }}" \
             "${{ github.event.inputs.VENDOR_URL }}" \
             "$GITHUB_ENV" \
